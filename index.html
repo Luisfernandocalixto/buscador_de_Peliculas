@@ -11,22 +11,112 @@
   <meta property="og:image" content="/img/logo.svg">
   <meta property="og:description" content="Realiza busqueda de las películas de tu agrado">
   <meta name="description" content="Realiza busqueda de las películas de tu agrado">
-  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/imagehover.min.css">
   <link rel="shortcut icon" href="/img/logo.svg" type="image/x-icon">
   <title>Buscador de películas</title>
 </head>
 
 <body>
+  <header>
 
+    <nav aria-label="navbar">
+      <ul class="navLinks">
+        <li>
+          <img class="image" src="./img/logoTMDB.webp" alt="Logo">
+        </li>
+        <li>
+          Explorar
+        </li>
+        <li>
+          Series
+        </li>
+        <li>
+          Estrenos Cine
+        </li>
+        <li>
+          Géneros
+        </li>
+        <li>
+          Por Año
+        </li>
+        <li>
+          Idiomas
+        </li>
+        <li class="menu">
+
+          <svg height="24px" width="24px">
+            <use xlink:href="./svg/sprite.svg#burguerMenu"></use>
+          </svg>
+        </li>
+      </ul>
+    </nav>
+
+
+    <div class="">
+      <ul class="glossary">
+        <li>a</li>
+        <li>b</li>
+        <li>c</li>
+        <li>d</li>
+        <li>e</li>
+        <li>f</li>
+        <li>g</li>
+        <li>h</li>
+        <li>i</li>
+        <li>j</li>
+        <li>k</li>
+        <li>l</li>
+        <li>m</li>
+        <li>n</li>
+        <li>o</li>
+        <li>p</li>
+        <li>q</li>
+        <li>r</li>
+        <li>s</li>
+        <li>t</li>
+        <li>u</li>
+        <li>v</li>
+        <li>w</li>
+        <li>x</li>
+        <li>y</li>
+        <li>z</li>
+      </ul>
+
+    </div>
+  </header>
+  <nav class="sideCard" aria-label="sideMenu">
+    <ul class="sideUl">
+      <li class="sideLi sideLi-content ">
+        Explorar
+      </li>
+      <li class="sideLi sideLi-content ">
+        Series
+      </li>
+      <li class="sideLi sideLi-content ">
+        Estrenos Cine
+      </li>
+      <li class="sideLi sideLi-content ">
+        Géneros
+      </li>
+      <li class="sideLi sideLi-content ">
+        Por Año
+      </li>
+      <li class="sideLi sideLi-content ">
+        Idiomas
+      </li>
+    </ul>
+  </nav>
   <div class="container">
-    <h1>Bienvenidos. Explora ahora.</h1>
     <p id="Recomendar">Muchas peliculas con <img id="Image" src="./img/logoTMDB.webp" alt="Logo"></p>
     <input type="text" id="searchInput" placeholder="Ingrese el título de la película">
     <button id="searchButton">Buscar</button>
   </div>
-  <div id="results" ></div>
+  <div id="results"></div>
 
-  <script src="./script.js"></script>
+
+
+  <script type="module" src="./js/script.js"></script>
 </body>
 
 </html>
